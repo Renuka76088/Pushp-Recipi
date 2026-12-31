@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pushp Preview</title><link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Poppins&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body >
+<header class="head">
+  <div class="wrap">
+    <a href="#"><img src="./assets/logo.png" alt="Pushp Brand"></a>
+    <a class="back" href="#" onclick="if(history.length>1){history.back();return false;}">&larr; Back</a>
+  </div>
+</header>
+<section class="hero2">
+  <img src="./assets/gobi.jpg" alt="Gobi Paneer">  <div class="wrap">
+    <span class="tag">Pushp ki Rasoi</span>
+    <h1>Gobi Paneer Recipe</h1>
+    <p>Soft paneer and fresh gobi cooked in a spicy onion tomato gravy with Pushp masale. Serve hot with roti or naan.</p>
+    <a class="btn" href="#cook">Start Cooking</a>
+    <a class="btn" href="#video">&#9654; Video</a>
+    <button type="button" class="save btn">&#9825; Save</button>
+  </div>
+</section>
+<main class="recipe">
+  <section class="box info" id="card">
+    <div>
+      <img src="./assets/gobi.jpg" alt="">      <div class="acts"><button type="button" class="main" onclick="window.print()">Print Recipe</button></div>
+    </div>
+    <div>
+      <h2>Gobi Paneer</h2>
+      <p>Soft paneer and fresh gobi cooked in a spicy onion tomato gravy with Pushp masale. Serve hot with roti or naan.</p>
+      <p>Author <b>Pushp Kitchen</b><br>Course <b>Dinner</b><br>Cuisine <b>Indian</b><br>Difficulty <b>Easy</b><br>Servings <b>4</b></p>
+    </div>
+    <div class="times"><div>Prep<b>10 mins</b></div><div>Cook<b>15 mins</b></div><div>Rest<b>5 mins</b></div><div>Total<b>30 Mins</b></div></div>
+  </section>
+
+  <section class="box">
+    <div class="scale">Servings: <button type="button" class="on" data-x="1">1x</button><button type="button" data-x="2">2x</button><button type="button" data-x="3">3x</button></div>
+    <h2>Ingredients</h2>
+          <h3>Vegetables</h3>
+      <div class="ings">
+                  <button type="button" class="ing"><i>&#129382;</i><span><b data-q="2">2</b> cups gobi florets</span></button>
+                  <button type="button" class="ing"><i>&#129472;</i><span><b data-q="200">200</b> g paneer cubes</span></button>
+                  <button type="button" class="ing"><i>&#129477;</i><span><b data-q="1">1</b>  onion, chopped</span></button>
+                  <button type="button" class="ing"><i>&#127813;</i><span><b data-q="2">2</b>  tomatoes, pureed</span></button>
+              </div>
+          <h3>Masala</h3>
+      <div class="ings">
+                  <button type="button" class="ing"><i>&#129474;</i><span><b data-q="2">2</b> tsp Pushp Paneer Masala</span></button>
+                  <button type="button" class="ing"><i>&#127798;</i><span><b data-q="1">1</b> tsp Pushp Chilli Powder</span></button>
+                  <button type="button" class="ing"><i>&#129476;</i><span><b data-q="1">1</b> tbsp ginger garlic paste</span></button>
+                  <button type="button" class="ing"><i>&#127862;</i><span><b data-q="2">2</b> tbsp oil</span></button>
+              </div>
+      </section>
+
+  <section class="box method">
+    <h2>Kaise Banayein</h2>
+    <ol class="how">
+      <li><strong>Prepare the gobi</strong><p>Cut into florets and blanch in salted water for 3 minutes.</p></li><li><strong>Fry the paneer</strong><p>Lightly fry the cubes till golden and keep aside.</p></li><li><strong>Make the base</strong><p>Saute onion and ginger garlic paste, then add the tomato puree.</p></li><li><strong>Add the masala</strong><p>Stir in the Pushp masale and cook till oil separates.</p></li><li><strong>Cook the gobi</strong><p>Add gobi, cover and cook on low flame till tender.</p></li><li><strong>Finish</strong><p>Mix in the paneer, simmer for 2 minutes and serve.</p></li>    </ol>
+  </section>
+
+  <section class="cook" id="cook">
+    <div class="stage">
+      <div class="bars"><button type="button" aria-label="Step"></button><button type="button" aria-label="Step"></button><button type="button" aria-label="Step"></button><button type="button" aria-label="Step"></button><button type="button" aria-label="Step"></button><button type="button" aria-label="Step"></button></div>
+      <b class="big"></b>
+    </div>
+    <div class="steptext">
+      <h2>Cooking Mode</h2>
+              <div class="step" data-min="3">
+          <h3>Step 1: Prepare the gobi</h3>
+          <p>Cut into florets and blanch in salted water for 3 minutes.</p>
+        </div>
+              <div class="step" data-min="5" hidden>
+          <h3>Step 2: Fry the paneer</h3>
+          <p>Lightly fry the cubes till golden and keep aside.</p>
+        </div>
+              <div class="step" data-min="5" hidden>
+          <h3>Step 3: Make the base</h3>
+          <p>Saute onion and ginger garlic paste, then add the tomato puree.</p>
+        </div>
+              <div class="step" data-min="2" hidden>
+          <h3>Step 4: Add the masala</h3>
+          <p>Stir in the Pushp masale and cook till oil separates.</p>
+        </div>
+              <div class="step" data-min="10" hidden>
+          <h3>Step 5: Cook the gobi</h3>
+          <p>Add gobi, cover and cook on low flame till tender.</p>
+        </div>
+              <div class="step" data-min="2" hidden>
+          <h3>Step 6: Finish</h3>
+          <p>Mix in the paneer, simmer for 2 minutes and serve.</p>
+        </div>
+            <p><button type="button" class="btn timer">&#9654; Start timer</button></p>
+      <p><button type="button" class="nav" data-go="-1">&larr; Back</button> <button type="button" class="nav" data-go="1">Next &rarr;</button></p>
+    </div>
+  </section>
+
+  <section class="thali-box reveal" data-dish="gobi-paneer">
+    <header><h2>Apni Pushp Thali Banayein</h2><p>Side se Pushp masale chuniye, wo seedhe aapki thali me sajenge.</p></header>
+    <div class="shelf">
+              <button type="button" data-n="Chilli Powder" data-img="./assets/p1.jpg" data-c="#c4141a"><img src="./assets/p1.jpg" alt=""><span>Chilli Powder</span></button>
+              <button type="button" data-n="Paneer Masala" data-img="./assets/p2.jpg" data-c="#d9822b"><img src="./assets/p2.jpg" alt=""><span>Paneer Masala</span></button>
+              <button type="button" data-n="Rajma Masala" data-img="./assets/p3.jpg" data-c="#9c3d1f"><img src="./assets/p3.jpg" alt=""><span>Rajma Masala</span></button>
+              <button type="button" data-n="Garam Masala" data-img="./assets/p4.jpg" data-c="#4a2a1a"><img src="./assets/p4.jpg" alt=""><span>Garam Masala</span></button>
+              <button type="button" data-n="Achar Masala" data-img="./assets/product.png" data-c="#d2451e"><img src="./assets/product.png" alt=""><span>Achar Masala</span></button>
+              <button type="button" data-n="Cumin Powder" data-img="./assets/cumin.jpg" data-c="#8a6a34"><img src="./assets/cumin.jpg" alt=""><span>Cumin Powder</span></button>
+          </div>
+    <div>
+      <div class="thali" aria-live="polite"><div class="centre">Pushp<br>Thali</div></div>
+      <p class="msg" role="status"></p>
+      <p class="dacts"><button type="button" data-a="save">Thali save karein</button><button type="button" data-a="share">WhatsApp par bhejein</button><button type="button" data-a="clear">Khali karein</button></p>
+    </div>
+  </section>
+
+  <section class="box tips" id="tips">
+    <h2>Tips for Gobi Paneer</h2>
+        <ul class="tiplist">
+      <li>Gobi ko namak wale garam paani me 3 minute hi blanch karein.<cite>Pushp Kitchen</cite></li><li>Fry kiya paneer paani me rakhein, soft rahega.<cite>Pushp Kitchen</cite></li><li>Tomato puree ko tel chhodne tak pakayein.<cite>Pushp Kitchen</cite></li><li>Gravy teekhi ho jaye to thodi malai mila dein.<cite>Pushp Kitchen</cite></li>          </ul>
+    <h3>Aapki tip likhein</h3>
+        <form method="post" action="#">
+      <input type="hidden" name="action" value="pushp_tip">
+      <input type="hidden" name="dish" value="gobi-paneer">
+            <input type="text" name="website" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="text" name="tip_name" placeholder="Aapka naam" aria-label="Naam" maxlength="40" required>
+      <textarea name="tip" rows="3" placeholder="Is recipe ke liye aapki tip..." aria-label="Tip" maxlength="400" required></textarea>
+      <button type="submit" class="btn">Tip bhejein</button>
+    </form>
+  </section>
+
+  <section class="box vid" id="video">
+    <h2>Recipe Video</h2>
+          <video controls playsinline preload="metadata" src="./assets/video.mp4"></video>
+      </section>
+
+  <section class="box reveal">
+    <h2>Products Used</h2>
+    <div class="products">
+              <figure><img src="./assets/p1.jpg" alt=""><figcaption>Chilli Powder</figcaption></figure>
+              <figure><img src="./assets/p2.jpg" alt=""><figcaption>Paneer Masala</figcaption></figure>
+              <figure><img src="./assets/p3.jpg" alt=""><figcaption>Rajma Masala</figcaption></figure>
+              <figure><img src="./assets/p4.jpg" alt=""><figcaption>Garam Masala</figcaption></figure>
+          </div>
+  </section>
+
+  <section class="row reviews reveal">
+    <div class="rowhead"><h2>Reviews</h2>
+      <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
+      <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="track">
+              <blockquote class="review">
+          <img src="./assets/product.png" alt="Pushp Achar Masala">
+          <div><p>Absolutely loved Pushp Masale! The aroma and taste instantly elevate any dish. The packaging is premium, and you can actually feel the freshness of the spices.</p><cite>Sanjana Rithal</cite></div>
+        </blockquote>
+              <blockquote class="review">
+          <img src="./assets/product.png" alt="Pushp Achar Masala">
+          <div><p>Absolutely loved Pushp Masale! The aroma and taste instantly elevate any dish. The packaging is premium, and you can actually feel the freshness of the spices.</p><cite>Sanjana Rithal</cite></div>
+        </blockquote>
+              <blockquote class="review">
+          <img src="./assets/product.png" alt="Pushp Achar Masala">
+          <div><p>Absolutely loved Pushp Masale! The aroma and taste instantly elevate any dish. The packaging is premium, and you can actually feel the freshness of the spices.</p><cite>Sanjana Rithal</cite></div>
+        </blockquote>
+              <blockquote class="review">
+          <img src="./assets/product.png" alt="Pushp Achar Masala">
+          <div><p>Absolutely loved Pushp Masale! The aroma and taste instantly elevate any dish. The packaging is premium, and you can actually feel the freshness of the spices.</p><cite>Sanjana Rithal</cite></div>
+        </blockquote>
+          </div>
+  </section>
+
+  <div class="react">
+    <h2>What&rsquo;s Your Reaction?</h2>
+          <button type="button"><i>&#128523;</i> Yummy</button>
+          <button type="button"><i>&#128525;</i> Love</button>
+          <button type="button"><i>&#128558;</i> Wow</button>
+          <button type="button"><i>&#128512;</i> Happy</button>
+          <button type="button"><i>&#128577;</i> Sad</button>
+      </div>
+
+  <nav class="pn">
+          <a href="recipe.html?dish=shahi-paneer"><small>&larr; Previous</small>Shahi Paneer</a>
+          <a href="recipe.html?dish=paneer-butter-masala"><small>Next &rarr;</small>Paneer Butter Masala</a>
+      </nav>
+
+  <section class="like reveal">
+    <h2>You may also like...</h2>
+    <div class="grid">
+              <article class="card">
+          <div class="thumb"></div>
+          <h3>Masala Poha</h3>
+          <p>15 Mins | Easy</p>
+          <a class="go" href="recipe.html?dish=masala-poha" aria-label="Masala Poha"></a>
+        </article>
+              <article class="card">
+          <div class="thumb"></div>
+          <h3>Chole Bhature</h3>
+          <p>45 Mins | Medium</p>
+          <a class="go" href="recipe.html?dish=chole-bhature" aria-label="Chole Bhature"></a>
+        </article>
+              <article class="card">
+          <div class="thumb"></div>
+          <h3>Samosa</h3>
+          <p>40 Mins | Medium</p>
+          <a class="go" href="recipe.html?dish=samosa" aria-label="Samosa"></a>
+        </article>
+          </div>
+  </section>
+</main>
+<script>
+(function () {
+  var one = function (s) { return document.querySelectorAll(s); };
+  one('.scale button').forEach(function (b) {
+    b.onclick = function () {
+      one('.scale button').forEach(function (o) { o.classList.toggle('on', o === b); });
+      one('[data-q]').forEach(function (q) { q.textContent = q.dataset.q * b.dataset.x; });
+    };
+  });
+  one('.react button').forEach(function (b) {
+    b.onclick = function () {
+      one('.react button').forEach(function (o) { o.classList.toggle('on', o === b); });
+    };
+  });
+  one('.ing').forEach(function (b) { b.onclick = function () { b.classList.toggle('done'); }; });
+  (function () {
+    var box = document.querySelector('.thali-box'), th = box.querySelector('.thali'), msg = box.querySelector('.msg');
+    var items = Array.from(box.querySelectorAll('.shelf button')), key = 'thali-' + box.dataset.dish, mine = [];
+    function draw() {
+      th.querySelectorAll('.bowl').forEach(function (b) { b.remove(); });
+      items.forEach(function (i) { i.classList.toggle('on', mine.indexOf(i.dataset.n) > -1); });
+      mine.forEach(function (n, k) {
+        var i = items.find(function (x) { return x.dataset.n === n; });
+        var a = (k / mine.length) * 2 * Math.PI - Math.PI / 2, b = document.createElement('button'), im = new Image(), s = document.createElement('span');
+        b.type = 'button'; b.className = 'bowl'; b.title = n + ' hatayein';
+        b.style.left = 50 + 33 * Math.cos(a) + '%'; b.style.top = 50 + 33 * Math.sin(a) + '%'; b.style.background = i.dataset.c;
+        im.src = i.dataset.img; im.alt = ''; s.textContent = n; b.append(im, s);
+        b.onclick = function () { mine.splice(k, 1); draw(); };
+        th.appendChild(b);
+      });
+      msg.textContent = mine.length ? mine.length + ' masale aapki thali me hain.' : 'Thali khali hai, masala chuniye.';
+    }
+    items.forEach(function (i) {
+      i.onclick = function () { var k = mine.indexOf(i.dataset.n); if (k > -1) mine.splice(k, 1); else mine.push(i.dataset.n); draw(); };
+    });
+    box.querySelectorAll('[data-a]').forEach(function (b) {
+      b.onclick = function () {
+        if (b.dataset.a === 'clear') { mine = []; draw(); return; }
+        if (!mine.length) { msg.textContent = 'Pehle masale chuniye.'; return; }
+        if (b.dataset.a === 'share') { window.open('https://wa.me/?text=' + encodeURIComponent('Meri Pushp Thali: ' + mine.join(', '))); return; }
+        try { localStorage.setItem(key, JSON.stringify(mine)); msg.textContent = 'Thali is device par save ho gayi.'; } catch (e) { msg.textContent = 'Save nahi ho payi.'; }
+      };
+    });
+    try { mine = (JSON.parse(localStorage.getItem(key)) || []).filter(function (n) { return items.some(function (i) { return i.dataset.n === n; }); }); } catch (e) { mine = []; }
+    draw();
+  })();
+  var steps = one('.step'), bars = one('.bars button'), tb = document.querySelector('.timer'), cur = 0, tick;
+  function go(n) {
+    cur = (n + steps.length) % steps.length;
+    steps.forEach(function (el, k) { el.hidden = k !== cur; bars[k].classList.toggle('on', k <= cur); });
+    clearInterval(tick); tick = null;
+    document.querySelector('.big').textContent = cur + 1;
+    tb.textContent = '\u25B6 Start timer (' + steps[cur].dataset.min + ' min)';
+  }
+  one('[data-go]').forEach(function (b) { b.onclick = function () { go(cur + Number(b.dataset.go)); }; });
+  bars.forEach(function (b, k) { b.onclick = function () { go(k); }; });
+  tb.onclick = function () {
+    if (tick) { go(cur); return; }
+    var left = steps[cur].dataset.min * 60;
+    tick = setInterval(function () {
+      left--;
+      tb.textContent = left > 0 ? Math.floor(left / 60) + ':' + ('0' + left % 60).slice(-2) + ' (stop)' : 'Time ho gaya!';
+      if (left <= 0) clearInterval(tick);
+    }, 1000);
+  };
+  var x0, st = document.querySelector('.stage');
+  st.ontouchstart = function (e) { x0 = e.touches[0].clientX; };
+  st.ontouchend = function (e) { var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1)); };
+  go(0);
+  var s = document.querySelector('.save'), key = 'saved-gobi-paneer';
+  function show(on) { s.classList.toggle('on', on); s.textContent = on ? '\u2665 Saved' : '\u2661 Save'; }
+  try { show(localStorage.getItem(key) === '1'); } catch (e) {}
+  s.onclick = function () {
+    var on = !s.classList.contains('on'); show(on);
+    try { localStorage.setItem(key, on ? '1' : ''); } catch (e) {}
+  };
+})();
+</script>
+<footer class="foot" id="contact">
+  <img class="flogo" src="./assets/logo.png" alt="Pushp Brand">
+  <h2>Show Some Love on:</h2>
+  <div class="social">
+    <a href="#" aria-label="Instagram"><img data-nozoom src="./assets/instagram.png" alt=""></a>
+    <a href="#" aria-label="Facebook"><img data-nozoom src="./assets/facebook.png" alt=""></a>
+    <a href="#" aria-label="X"><img data-nozoom src="./assets/x.png" alt=""></a>
+  </div>
+  <h3>Never Miss A Recipe!</h3>
+  <p>Join thousands of subscribers and get our best recipes delivered each week!</p>
+  <div class="sub">
+    <form onsubmit="return false">
+      <input type="email" placeholder="Your Email Address" aria-label="Email">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</footer>
+<script>
+var vid = document.querySelector('.video video'), snd = document.querySelector('.sound');
+if (snd) snd.onclick = function () {
+  vid.muted = !vid.muted; vid.play();
+  snd.textContent = vid.muted ? 'Turn sound on' : 'Turn sound off';
+};
+document.querySelectorAll('.row').forEach(function (row) {
+  var t = row.querySelector('.track');
+  row.querySelectorAll('[data-dir]').forEach(function (b) {
+    b.onclick = function () { t.scrollBy({ left: b.dataset.dir * t.clientWidth * 0.9, behavior: 'smooth' }); };
+  });
+});
+document.querySelectorAll('.cats button').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var on = btn.getAttribute('aria-pressed') !== 'true';
+    document.querySelectorAll('.cats button').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    btn.setAttribute('aria-pressed', on);
+    document.querySelectorAll('.card').forEach(function (c) {
+      c.hidden = on && c.dataset.meal !== btn.textContent.trim();
+    });
+    document.querySelectorAll('.track').forEach(function (t) { t.scrollLeft = 0; });
+  });
+});
+if ('IntersectionObserver' in window) {
+  var io = new IntersectionObserver(function (list) {
+    list.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('wait'); io.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('wait'); io.observe(el); });
+}
+</script>
+<script>
+(function () {
+  var lb = document.createElement('dialog'), big = new Image();
+  lb.className = 'zoom'; lb.appendChild(big); document.body.appendChild(lb);
+  lb.onclick = function () { lb.close(); };
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t.closest('.hero2') && !t.closest('a,button')) t = document.querySelector('.hero2 > img');
+    if (!t || t.tagName !== 'IMG' || t === big || t.hasAttribute('data-nozoom') || t.closest('a,button')) return;
+    big.src = t.src; big.alt = t.alt; lb.showModal();
+  });
+})();
+</script>
+</body>
+</html>
