@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pushp Preview</title><link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Poppins&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body >
+<header class="head">
+  <div class="wrap">
+    <a href="#"><img src="./assets/logo.png" alt="Pushp Brand"></a>
+    <a class="back" href="#" onclick="if(history.length>1){history.back();return false;}">&larr; Back</a>
+  </div>
+</header>
+<section class="video">
+  <video autoplay muted loop playsinline>
+    <source src="./assets/video.mp4" type="video/mp4">
+  </video>
+  <button type="button" class="sound">Turn sound on</button>
+  <div class="intro wrap">
+  <h1>Explore Our Recipes!</h1>
+  <p>Make your everyday dishes extraordinary with Pushp masale.</p>
+</div>
+</section>
+<main class="wrap">
+
+  <div class="tools" id="recipes">
+    <button type="button" class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h11M3 12h9M3 18h7M19 5v14m-3-3 3 3 3-3"/></svg>Sort</button>
+    <button type="button" class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18M15 3v6M8 9v6M14 15v6"/></svg>Filters</button>
+    <form class="search" action="#">
+      <input type="search" name="s" placeholder="What do you like to eat?" aria-label="Search recipes">
+      <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
+    </form>
+  </div>
+
+  <div class="cats">
+          <button type="button" aria-pressed="false">Breakfast</button>
+          <button type="button" aria-pressed="false">Lunch</button>
+          <button type="button" aria-pressed="false">Dinner</button>
+          <button type="button" aria-pressed="false">Snacks</button>
+          <button type="button" aria-pressed="false">Special</button>
+      </div>
+
+      <section class="row reveal">
+      <div class="rowhead">
+        <h2>Popular Recipes</h2>
+        <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
+        <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+      </div>
+      <div class="track">
+              <article class="card" data-meal="Dinner">
+                      <img class="thumb" src="./assets/gobi.jpg" alt="Gobi Paneer">
+                    <h3>Gobi Paneer</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 30 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Easy</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Dinner</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=gobi-paneer" aria-label="Gobi Paneer recipe"></a>
+        </article>
+              <article class="card" data-meal="Dinner">
+                      <div class="thumb"></div>
+                    <h3>Paneer Butter Masala</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 30 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Easy</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Dinner</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=paneer-butter-masala" aria-label="Paneer Butter Masala recipe"></a>
+        </article>
+              <article class="card" data-meal="Breakfast">
+                      <div class="thumb"></div>
+                    <h3>Masala Poha</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 15 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Easy</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Breakfast</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=masala-poha" aria-label="Masala Poha recipe"></a>
+        </article>
+              <article class="card" data-meal="Lunch">
+                      <div class="thumb"></div>
+                    <h3>Chole Bhature</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 45 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Medium</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Lunch</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=chole-bhature" aria-label="Chole Bhature recipe"></a>
+        </article>
+              <article class="card" data-meal="Snacks">
+                      <div class="thumb"></div>
+                    <h3>Samosa</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 40 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Medium</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Snacks</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=samosa" aria-label="Samosa recipe"></a>
+        </article>
+              <article class="card" data-meal="Lunch">
+                      <div class="thumb"></div>
+                    <h3>Veg Biryani</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 50 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Medium</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Lunch</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=veg-biryani" aria-label="Veg Biryani recipe"></a>
+        </article>
+              <article class="card" data-meal="Breakfast">
+                      <div class="thumb"></div>
+                    <h3>Aloo Paratha</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 25 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Easy</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Breakfast</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=aloo-paratha" aria-label="Aloo Paratha recipe"></a>
+        </article>
+              <article class="card" data-meal="Special">
+                      <div class="thumb"></div>
+                    <h3>Shahi Paneer</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 40 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Medium</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Special</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=shahi-paneer" aria-label="Shahi Paneer recipe"></a>
+        </article>
+            </div>
+    </section>
+      <section class="row reveal">
+      <div class="rowhead">
+        <h2>Quick and Easy</h2>
+        <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
+        <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+      </div>
+      <div class="track">
+              <article class="card" data-meal="Special">
+                      <div class="thumb"></div>
+                    <h3>Shahi Paneer</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 40 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Medium</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Special</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=shahi-paneer" aria-label="Shahi Paneer recipe"></a>
+        </article>
+              <article class="card" data-meal="Breakfast">
+                      <div class="thumb"></div>
+                    <h3>Aloo Paratha</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 25 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Easy</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Breakfast</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=aloo-paratha" aria-label="Aloo Paratha recipe"></a>
+        </article>
+              <article class="card" data-meal="Lunch">
+                      <div class="thumb"></div>
+                    <h3>Veg Biryani</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 50 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Medium</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Lunch</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=veg-biryani" aria-label="Veg Biryani recipe"></a>
+        </article>
+              <article class="card" data-meal="Snacks">
+                      <div class="thumb"></div>
+                    <h3>Samosa</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 40 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Medium</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Snacks</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=samosa" aria-label="Samosa recipe"></a>
+        </article>
+              <article class="card" data-meal="Lunch">
+                      <div class="thumb"></div>
+                    <h3>Chole Bhature</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 45 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Medium</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Lunch</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=chole-bhature" aria-label="Chole Bhature recipe"></a>
+        </article>
+              <article class="card" data-meal="Breakfast">
+                      <div class="thumb"></div>
+                    <h3>Masala Poha</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 15 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Easy</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Breakfast</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=masala-poha" aria-label="Masala Poha recipe"></a>
+        </article>
+              <article class="card" data-meal="Dinner">
+                      <div class="thumb"></div>
+                    <h3>Paneer Butter Masala</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 30 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Easy</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Dinner</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=paneer-butter-masala" aria-label="Paneer Butter Masala recipe"></a>
+        </article>
+              <article class="card" data-meal="Dinner">
+                      <img class="thumb" src="./assets/gobi.jpg" alt="Gobi Paneer">
+                    <h3>Gobi Paneer</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l-3 2"/></svg><span><b>Time:</b> 30 Mins</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11h14v10H5zM3 14h2m14 0h2M4 11h16M9 2q2 2 0 5M12 2q2 2 0 5M15 2q2 2 0 5"/></svg><span><b>Mode:</b> Easy</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12h20c-1 5-5 8-10 8S3 17 2 12zM5 12c1-7 13-7 14 0M9 10h1m4-1h1"/></svg><span><b>Meal:</b> Dinner</span></li>
+          </ul>
+        <a class="go" href="recipe.html?dish=gobi-paneer" aria-label="Gobi Paneer recipe"></a>
+        </article>
+            </div>
+    </section>
+  
+  <section class="row reviews reveal" id="reviews">
+    <div class="rowhead">
+      <h2>Reviews</h2>
+      <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
+      <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="track">
+              <blockquote class="review">
+          <img src="./assets/product.png" alt="Pushp product">
+          <div>
+            <p>Absolutely loved Pushp Masale! The aroma and taste instantly elevate any dish. The packaging is premium, and you can actually feel the freshness of the spices. Highly recommend for anyone who loves authentic Indian flavours.</p>
+            <cite>Sanjana Rithal</cite>
+          </div>
+        </blockquote>
+              <blockquote class="review">
+          <img src="./assets/product.png" alt="Pushp product">
+          <div>
+            <p>Absolutely loved Pushp Masale! The aroma and taste instantly elevate any dish. The packaging is premium, and you can actually feel the freshness of the spices. Highly recommend for anyone who loves authentic Indian flavours.</p>
+            <cite>Sanjana Rithal</cite>
+          </div>
+        </blockquote>
+              <blockquote class="review">
+          <img src="./assets/product.png" alt="Pushp product">
+          <div>
+            <p>Absolutely loved Pushp Masale! The aroma and taste instantly elevate any dish. The packaging is premium, and you can actually feel the freshness of the spices. Highly recommend for anyone who loves authentic Indian flavours.</p>
+            <cite>Sanjana Rithal</cite>
+          </div>
+        </blockquote>
+              <blockquote class="review">
+          <img src="./assets/product.png" alt="Pushp product">
+          <div>
+            <p>Absolutely loved Pushp Masale! The aroma and taste instantly elevate any dish. The packaging is premium, and you can actually feel the freshness of the spices. Highly recommend for anyone who loves authentic Indian flavours.</p>
+            <cite>Sanjana Rithal</cite>
+          </div>
+        </blockquote>
+          </div>
+  </section>
+</main>
+<footer class="foot" id="contact">
+  <img class="flogo" src="./assets/logo.png" alt="Pushp Brand">
+  <h2>Show Some Love on:</h2>
+  <div class="social">
+    <a href="#" aria-label="Instagram"><img data-nozoom src="./assets/instagram.png" alt=""></a>
+    <a href="#" aria-label="Facebook"><img data-nozoom src="./assets/facebook.png" alt=""></a>
+    <a href="#" aria-label="X"><img data-nozoom src="./assets/x.png" alt=""></a>
+  </div>
+  <h3>Never Miss A Recipe!</h3>
+  <p>Join thousands of subscribers and get our best recipes delivered each week!</p>
+  <div class="sub">
+    <form onsubmit="return false">
+      <input type="email" placeholder="Your Email Address" aria-label="Email">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</footer>
+<script>
+var vid = document.querySelector('.video video'), snd = document.querySelector('.sound');
+if (snd) snd.onclick = function () {
+  vid.muted = !vid.muted; vid.play();
+  snd.textContent = vid.muted ? 'Turn sound on' : 'Turn sound off';
+};
+document.querySelectorAll('.row').forEach(function (row) {
+  var t = row.querySelector('.track');
+  row.querySelectorAll('[data-dir]').forEach(function (b) {
+    b.onclick = function () { t.scrollBy({ left: b.dataset.dir * t.clientWidth * 0.9, behavior: 'smooth' }); };
+  });
+});
+document.querySelectorAll('.cats button').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var on = btn.getAttribute('aria-pressed') !== 'true';
+    document.querySelectorAll('.cats button').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    btn.setAttribute('aria-pressed', on);
+    document.querySelectorAll('.card').forEach(function (c) {
+      c.hidden = on && c.dataset.meal !== btn.textContent.trim();
+    });
+    document.querySelectorAll('.track').forEach(function (t) { t.scrollLeft = 0; });
+  });
+});
+if ('IntersectionObserver' in window) {
+  var io = new IntersectionObserver(function (list) {
+    list.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('wait'); io.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('wait'); io.observe(el); });
+}
+</script>
+<script>
+(function () {
+  var lb = document.createElement('dialog'), big = new Image();
+  lb.className = 'zoom'; lb.appendChild(big); document.body.appendChild(lb);
+  lb.onclick = function () { lb.close(); };
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t.closest('.hero2') && !t.closest('a,button')) t = document.querySelector('.hero2 > img');
+    if (!t || t.tagName !== 'IMG' || t === big || t.hasAttribute('data-nozoom') || t.closest('a,button')) return;
+    big.src = t.src; big.alt = t.alt; lb.showModal();
+  });
+})();
+</script>
+</body>
+</html>
