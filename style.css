@@ -255,25 +255,8 @@ main img:hover{transform:scale(1.06)}
 .zoom::backdrop{background:#000c}
 .recipe h2{position:relative;padding-bottom:8px}
 .recipe h2::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:4px;border-radius:4px;background:var(--red)}
-.thali-box{display:grid;grid-template-columns:300px 1fr;gap:28px;background:linear-gradient(160deg,#fff8ee,#fdeaea);border:1px solid #f3d7c4;border-radius:24px;padding:30px;margin-bottom:28px}
-.thali-box header{grid-column:1/-1}
-.shelf{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
-.shelf button{padding:10px;border:2px solid transparent;border-radius:16px;background:#fff;box-shadow:0 3px 12px #0001;font-weight:700;font-size:13px;cursor:pointer;transition:.3s}
-.shelf button:hover{transform:scale(1.1)}
-.shelf button.on{border-color:var(--red);background:#fff0f0}
-.shelf img{width:100%;height:90px;object-fit:contain;mix-blend-mode:multiply;margin-bottom:6px}
-.thali{position:relative;width:100%;max-width:500px;aspect-ratio:1;margin:auto;border-radius:50%;background:radial-gradient(circle,#fafafa 40%,#cfcfcf 64%,#eee 68%,#aaa);border:10px solid #d9d9d9;box-shadow:0 18px 40px #0003,inset 0 0 0 6px #fff}
-.centre{position:absolute;left:50%;top:50%;translate:-50% -50%;text-align:center;font-weight:700;font-size:22px;color:var(--red)}
-.bowl{position:absolute;translate:-50% -50%;width:23%;aspect-ratio:1;border-radius:50%;border:6px solid #e8e8e8;box-shadow:0 6px 12px #0004;cursor:pointer;animation:pop .4s;transition:scale .25s}
-.bowl:hover{scale:1.3;z-index:2}
-.bowl img{width:100%;height:100%;object-fit:contain;padding:4px;border-radius:50%;background:#fff;scale:.78}
-.bowl span{position:absolute;left:50%;top:100%;translate:-50%;white-space:nowrap;font-size:11px;font-weight:700;background:#fff;color:#111;border-radius:9px;padding:1px 8px}
 @keyframes pop{from{transform:scale(.4)}}
-.thali-box .msg{text-align:center;margin-top:18px}
-.thali-box .dacts{justify-content:center}
-.thali-box .dacts button{border-color:var(--red);background:var(--red);color:#fff}
 .method .how li p{color:#555}
-@media(max-width:760px){.thali-box{grid-template-columns:1fr;padding:18px}.shelf{grid-template-columns:repeat(3,1fr)}.bowl span{font-size:9px}}
 
 /* White header: logo left, back right */
 .head,body:has(.recipe) .head{background:#fff;box-shadow:0 2px 12px #0000001a}
@@ -293,3 +276,118 @@ body:has(.video) .back{display:none}
 .tips form{display:grid;gap:10px;max-width:560px}
 .tips input[type=text],.tips textarea{padding:12px 16px;border:1px solid #ddd;border-radius:12px;font:inherit}
 .tips form .btn{justify-self:start;border:0;cursor:pointer}
+
+/* Off-white theme */
+body,.video::after{background-color:#faf6ee}
+.video{background:#faf6ee}
+.video::after{background:linear-gradient(transparent,#faf6eee6 65%,#faf6ee)}
+.head,body:has(.recipe) .head,.foot,.tools,.card,.box,.cook,.track .review,.ing,.react button,.pn a,.acts>*,.nav{background-color:#fffdf8}
+.sub{background:#faf6ee}
+.acts .main,.acts .on,.react .on{background-color:var(--red)}
+.react .on{background-color:#fdeaea}
+.btn{display:inline-block;padding:12px 26px;border-radius:99px;background:var(--red);color:#fff;font-weight:700}
+
+/* Video in recipe card */
+.info{grid-template-columns:420px 1fr}
+.cardvid{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:18px;background:#000;box-shadow:0 10px 26px #0003;margin-bottom:14px}
+
+/* Prep / Cook / Rest / Total */
+.times{grid-template-columns:repeat(4,1fr);gap:0;padding:6px;border-radius:22px;background:#f7eee0}
+.times div{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;background:none;text-align:left;padding:14px 18px;border-radius:18px}
+.times div+div{border-left:1px dashed #d9c4a3}
+.times i{grid-row:span 2;width:50px;height:50px;display:grid;place-items:center;border-radius:50%;background:#fffdf8;font-style:normal;font-size:24px;box-shadow:0 3px 10px #0001}
+.times span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#7a6a55}
+.times b{font-size:21px;color:#1c1c1c}
+.times div:last-child{background:linear-gradient(135deg,var(--red),#a90f15);border:0}
+.times div:last-child span,.times div:last-child b{color:#fff}
+
+@media(max-width:900px){.info{grid-template-columns:1fr}}
+@media(max-width:700px){
+.head .wrap{padding:10px 10px}
+.head img{width:115px}
+.cats{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}
+.cats button{flex:none}
+.track{scroll-padding:0 4px}
+.track .card,.track .review{flex:0 0 100%;scroll-snap-stop:always}
+.like .grid,.products{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:16px}
+.like .grid>*,.products>*{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
+.products img{height:240px}
+.times{grid-template-columns:1fr 1fr;gap:6px}
+.times div{padding:12px 8px;column-gap:8px}
+.times div+div{border:0}
+.times i{width:40px;height:40px;font-size:19px}
+.times b{font-size:17px}
+}
+@media(max-width:700px){
+.wrap{width:calc(100% - 20px)}
+.recipe{width:calc(100% - 16px)}
+.box{padding:14px}
+.back{padding:6px 16px;font-size:14px}
+}
+
+/* Spice Box: desktop par left masale, right box */
+.thali-box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 36px;align-items:start;background:#fff;border-radius:24px;padding:36px 32px;margin-bottom:28px;text-align:center}
+.recipe .thali-box h2{grid-column:1/-1;font:700 clamp(30px,4.5vw,50px)/1.2 'Playfair Display',Georgia,serif;margin:0;padding:0}
+.recipe .thali-box h2::after{display:none}
+.thali-box h2 em{font-style:normal;color:var(--red)}
+.sub-h{grid-column:1/-1;color:#666;margin-bottom:22px}
+.shelf{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.shelf button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;height:210px;min-width:0;padding:14px 8px;border:2px solid #eee6da;border-radius:22px;background:#faf6ee;font:700 14px Lato,sans-serif;color:#1c1c1c;cursor:pointer;transition:.3s}
+.shelf button:hover{transform:translateY(-5px);border-color:var(--red);box-shadow:0 14px 26px #0002}
+.shelf button.on{border-color:var(--red);background:#fdeaea}
+.shelf img{width:100%;height:140px;min-height:0;object-fit:contain;filter:drop-shadow(0 8px 7px #0004)}
+.stagebox{position:relative;max-width:520px;margin:auto}
+.stagebox>img{display:block;width:100%;cursor:default}
+.stagebox>img:hover{transform:none}
+.wood{position:absolute;inset:0}
+.slot{position:absolute;width:36.5%;height:18.6%;display:grid;grid-template:100%/100%;place-items:center;padding:1%;border:0;background:none;color:#fff9;font-size:34px;cursor:pointer}
+.slot:disabled{cursor:default}
+.slot:nth-child(odd){left:11.4%}.slot:nth-child(even){left:51.6%}
+.slot:nth-child(-n+2){top:19.2%}.slot:nth-child(3),.slot:nth-child(4){top:40.2%}.slot:nth-child(n+5){top:61.4%}
+.slot img{width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;filter:drop-shadow(0 7px 6px #0008);animation:drop .45s}
+@keyframes drop{from{opacity:0;transform:translateY(-40px) scale(1.2)}}
+.thali-box .msg{margin:6px 0 16px;font-weight:700}
+.thali-box .dacts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.thali-box .dacts button{padding:13px 24px;border:2px solid var(--red);border-radius:99px;background:#fff;color:var(--red);font:700 15px Lato,sans-serif;cursor:pointer;transition:.25s}
+.thali-box .dacts button:first-child,.thali-box .dacts button:hover{background:var(--red);color:#fff}
+.thali-box .dacts button:hover{transform:translateY(-3px);box-shadow:0 10px 18px #e31e2540}
+@media(max-width:800px){
+.thali-box{grid-template-columns:minmax(0,1fr);padding:24px 10px}
+.shelf{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.shelf button{height:150px;gap:6px;padding:8px 4px;border-radius:16px;font-size:11px}
+.shelf img{height:92px}
+.thali-box .dacts{flex-direction:column}
+.thali-box .dacts button{width:100%}
+}
+
+/* Previous / Next */
+.pn{grid-template-columns:1fr 1fr;gap:16px}
+.pn a,.pn a:last-child{position:relative;display:flex;flex-direction:column;justify-content:center;gap:8px;min-height:118px;padding:20px 24px;border:0;border-radius:24px;overflow:hidden;font-size:19px;line-height:1.3;text-align:left;box-shadow:0 10px 24px #0000001a;transition:transform .3s,box-shadow .3s}
+.pn a:last-child{align-items:flex-end;text-align:right;background:linear-gradient(135deg,var(--red),#a50e14);color:#fff}
+.pn a:first-child{background:#fff;border:2px solid #f1d9c6}
+.pn a:hover{transform:translateY(-4px);box-shadow:0 16px 30px #0003}
+.pn small{display:inline-block;align-self:flex-start;padding:5px 14px;border-radius:99px;background:var(--red);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.pn a:last-child small{align-self:flex-end;background:#fff;color:var(--red)}
+.pn a::after{content:"";position:absolute;width:90px;height:90px;right:-34px;top:-34px;border-radius:50%;background:#e31e2512}
+.pn a:last-child::after{right:auto;left:-34px;background:#ffffff1f}
+@media(max-width:700px){
+.pn{grid-template-columns:1fr 1fr;gap:10px}
+.pn a,.pn a:last-child{min-height:112px;padding:14px 12px;border-radius:18px;font-size:15px}
+.pn small{font-size:10px;padding:4px 10px}
+}
+
+/* Card: Time, Mode, Meal ek ke niche ek */
+.card ul{flex-direction:column;align-items:flex-start;gap:10px}
+
+/* Instagram reels */
+.reels{margin-bottom:28px}
+.reeltrack{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 0 14px}
+.reel{flex:0 0 calc((100% - 40px)/3);height:600px;border:0;border-radius:20px;background:#fff;box-shadow:0 8px 22px #0000001a;scroll-snap-align:start;scroll-snap-stop:always}
+.reel.empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;text-align:center;font-weight:700;color:#fff;background:linear-gradient(160deg,var(--red),#6d070b)}
+.reel.empty b{width:68px;height:68px;display:grid;place-items:center;border-radius:50%;background:#fff;color:var(--red);font-size:26px}
+@media(max-width:900px){.reel{flex-basis:calc((100% - 20px)/2)}}
+@media(max-width:600px){.reel{flex-basis:100%;height:580px}}
+@media print{.reels{display:none}}
+
+.react h2::after{left:50%;transform:translateX(-50%)}
+.reels .reeltrack{gap:20px}

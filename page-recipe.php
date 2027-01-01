@@ -25,20 +25,25 @@ $mins  = array( 3, 5, 5, 2, 10, 2 );
 </section>
 <main class="recipe">
   <section class="box info" id="card">
-    <div>
-      <?php if ( $d['image'] ) : ?><img src="<?php echo pushp_img( $d['image'] ); ?>" alt=""><?php else : ?><div class="thumb"></div><?php endif; ?>
+    <div id="video">
+      <?php if ( $d['video'] ) : ?>
+        <video class="cardvid" controls muted loop autoplay playsinline src="<?php echo pushp_img( $d['video'] ); ?>"></video>
+      <?php elseif ( $d['image'] ) : ?><img src="<?php echo pushp_img( $d['image'] ); ?>" alt=""><?php else : ?><div class="thumb"></div><?php endif; ?>
       <div class="acts"><button type="button" class="main" onclick="window.print()">Print Recipe</button></div>
     </div>
     <div>
       <h2><?php echo esc_html( $d['name'] ); ?></h2>
       <p><?php echo esc_html( $d['desc'] ); ?></p>
-      <p>Author <b>Pushp Kitchen</b><br>Course <b><?php echo esc_html( $d['meal'] ); ?></b><br>Cuisine <b>Indian</b><br>Difficulty <b><?php echo esc_html( $d['mode'] ); ?></b><br>Servings <b>4</b></p>
+      <p>Author <b>Pushp Kitchen</b><br>Course <b><?php echo esc_html( $d['meal'] ); ?></b><br>Cuisine <b>Indian</b><br>Difficulty <b><?php echo esc_html( $d['mode'] ); ?></b></p>
     </div>
-    <div class="times"><div>Prep<b>10 mins</b></div><div>Cook<b>15 mins</b></div><div>Rest<b>5 mins</b></div><div>Total<b><?php echo esc_html( $d['time'] ); ?></b></div></div>
+    <div class="times">
+      <?php foreach ( array( array('&#128298;','Prep','10 mins'), array('&#127859;','Cook','15 mins'), array('&#9749;','Rest','5 mins'), array('&#9201;','Total',$d['time']) ) as $t ) : ?>
+        <div><i><?php echo $t[0]; ?></i><span><?php echo esc_html( $t[1] ); ?></span><b><?php echo esc_html( $t[2] ); ?></b></div>
+      <?php endforeach; ?>
+    </div>
   </section>
 
   <section class="box">
-    <div class="scale">Servings: <button type="button" class="on" data-x="1">1x</button><button type="button" data-x="2">2x</button><button type="button" data-x="3">3x</button></div>
     <h2>Ingredients</h2>
     <?php foreach ( $d['ingredients'] as $group => $items ) : ?>
       <h3><?php echo esc_html( $group ); ?></h3>
@@ -78,16 +83,20 @@ $mins  = array( 3, 5, 5, 2, 10, 2 );
   </section>
 
   <section class="thali-box reveal" data-dish="<?php echo esc_attr( $key ); ?>">
-    <header><h2>Apni Pushp Thali Banayein</h2><p>Side se Pushp masale chuniye, wo seedhe aapki thali me sajenge.</p></header>
+    <h2>Create Your Own <em>Spice Box!</em></h2>
+    <p class="sub-h">Masala chuniye, wo seedha aapke box me bhar jayega.</p>
     <div class="shelf">
-      <?php foreach ( array( array('Chilli Powder','p1.jpg','#c4141a'), array('Paneer Masala','p2.jpg','#d9822b'), array('Rajma Masala','p3.jpg','#9c3d1f'), array('Garam Masala','p4.jpg','#4a2a1a'), array('Achar Masala','product.png','#d2451e'), array('Cumin Powder','cumin.jpg','#8a6a34') ) as $m ) : ?>
-        <button type="button" data-n="<?php echo esc_attr( $m[0] ); ?>" data-img="<?php echo pushp_img( $m[1] ); ?>" data-c="<?php echo esc_attr( $m[2] ); ?>"><img src="<?php echo pushp_img( $m[1] ); ?>" alt=""><span><?php echo esc_html( $m[0] ); ?></span></button>
+      <?php foreach ( array( 'sp1'=>'Black Pepper Powder', 'sp2'=>'Shahi Hing', 'sp3'=>'Jain Kitchen King', 'sp4'=>'Chilli Flakes', 'sp5'=>'Jal-Jeera Masala', 'sp6'=>'Turmeric Powder' ) as $f => $name ) : ?>
+        <button type="button" data-n="<?php echo esc_attr( $name ); ?>" data-img="<?php echo pushp_img( $f . '.png' ); ?>"><img src="<?php echo pushp_img( $f . '.png' ); ?>" alt=""><span><?php echo esc_html( $name ); ?></span></button>
       <?php endforeach; ?>
     </div>
-    <div>
-      <div class="thali" aria-live="polite"><div class="centre">Pushp<br>Thali</div></div>
-      <p class="msg" role="status"></p>
-      <p class="dacts"><button type="button" data-a="save">Thali save karein</button><button type="button" data-a="share">WhatsApp par bhejein</button><button type="button" data-a="clear">Khali karein</button></p>
+    <div class="boxside">
+      <div class="stagebox">
+        <img data-nozoom src="<?php echo pushp_img( 'spicebox.jpg' ); ?>" alt="Lakdi ka 6 khaano wala spice box">
+        <div class="wood"></div>
+      </div>
+    <p class="msg" role="status"></p>
+    <p class="dacts"><button type="button" data-a="save">Box save karein</button><button type="button" data-a="share">WhatsApp par bhejein</button><button type="button" data-a="clear">Khali karein</button></p>
     </div>
   </section>
 
@@ -116,15 +125,6 @@ $mins  = array( 3, 5, 5, 2, 10, 2 );
       <textarea name="tip" rows="3" placeholder="Is recipe ke liye aapki tip..." aria-label="Tip" maxlength="400" required></textarea>
       <button type="submit" class="btn">Tip bhejein</button>
     </form>
-  </section>
-
-  <section class="box vid" id="video">
-    <h2>Recipe Video</h2>
-    <?php if ( $d['video'] ) : ?>
-      <video controls playsinline preload="metadata" src="<?php echo pushp_img( $d['video'] ); ?>"></video>
-    <?php else : ?>
-      <p>Video coming soon.</p>
-    <?php endif; ?>
   </section>
 
   <section class="box reveal">
@@ -164,17 +164,51 @@ $mins  = array( 3, 5, 5, 2, 10, 2 );
     <?php endforeach; ?>
   </nav>
 
-  <section class="like reveal">
-    <h2>You may also like...</h2>
-    <div class="grid">
-      <?php for ( $k = 2; $k < 5; $k++ ) : $m = $all[ $keys[ ( $i + $k ) % $n ] ]; ?>
+  <section class="row like reveal">
+    <div class="rowhead"><h2>You may also like...</h2>
+      <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
+      <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="track">
+      <?php foreach ( $all as $m ) : if ( $m['slug'] === $key ) { continue; } ?>
         <article class="card">
-          <div class="thumb"></div>
+          <?php if ( $m['image'] ) : ?><img class="thumb" src="<?php echo pushp_img( $m['image'] ); ?>" alt=""><?php else : ?><div class="thumb"></div><?php endif; ?>
           <h3><?php echo esc_html( $m['name'] ); ?></h3>
           <p><?php echo esc_html( $m['time'] . ' | ' . $m['mode'] ); ?></p>
           <a class="go" href="<?php echo pushp_recipe_url( $m['slug'] ); ?>" aria-label="<?php echo esc_attr( $m['name'] ); ?>"></a>
         </article>
-      <?php endfor; ?>
+      <?php endforeach; ?>
+    </div>
+  </section>
+
+  
+<section class="row reels reveal">
+    <div class="rowhead"><h2><?php echo esc_html( $d['meal'] ); ?> Reels</h2>
+      <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
+      <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+    </div>
+    <?php
+    /* Har category me apni PUBLIC reels ke poore link daalein, quotes me, comma se alag.
+       Example: 'https://www.instagram.com/reel/XXXXXXXXXXX/' */
+    $reels = array(
+      'Breakfast' => array(),
+      'Lunch'     => array(),
+      'Dinner'    => array(),
+      'Snacks'    => array(),
+      'Special'   => array(),
+    );
+    $codes = array();
+    foreach ( $reels[ $d['meal'] ] ?? array() as $link ) {
+      if ( preg_match( '~instagram\.com/(?:[^/]+/)?(?:reel|reels|p)/([A-Za-z0-9_-]+)~', $link, $m ) ) { $codes[] = $m[1]; }
+    }
+    ?>
+    <div class="reeltrack track">
+      <?php foreach ( $codes as $code ) : ?>
+        <iframe class="reel" src="https://www.instagram.com/reel/<?php echo esc_attr( $code ); ?>/embed" title="Instagram reel" loading="lazy" allowfullscreen scrolling="no"></iframe>
+      <?php endforeach; ?>
+      <?php if ( ! $codes ) : for ( $k = 0; $k < 6; $k++ ) : ?>
+        <div class="reel empty"><b>&#9654;</b><span><?php echo esc_html( $d['meal'] ); ?> reel jaldi aa rahi hai</span></div>
+      <?php endfor; endif; ?>
     </div>
   </section>
 </main>
@@ -194,21 +228,22 @@ $mins  = array( 3, 5, 5, 2, 10, 2 );
   });
   one('.ing').forEach(function (b) { b.onclick = function () { b.classList.toggle('done'); }; });
   (function () {
-    var box = document.querySelector('.thali-box'), th = box.querySelector('.thali'), msg = box.querySelector('.msg');
-    var items = Array.from(box.querySelectorAll('.shelf button')), key = 'thali-' + box.dataset.dish, mine = [];
+    var box = document.querySelector('.thali-box'), th = box.querySelector('.wood'), msg = box.querySelector('.msg');
+    var items = Array.from(box.querySelectorAll('.shelf button')), key = 'spicebox-' + box.dataset.dish, mine = [];
     function draw() {
-      th.querySelectorAll('.bowl').forEach(function (b) { b.remove(); });
+      th.innerHTML = '';
       items.forEach(function (i) { i.classList.toggle('on', mine.indexOf(i.dataset.n) > -1); });
-      mine.forEach(function (n, k) {
-        var i = items.find(function (x) { return x.dataset.n === n; });
-        var a = (k / mine.length) * 2 * Math.PI - Math.PI / 2, b = document.createElement('button'), im = new Image(), s = document.createElement('span');
-        b.type = 'button'; b.className = 'bowl'; b.title = n + ' hatayein';
-        b.style.left = 50 + 33 * Math.cos(a) + '%'; b.style.top = 50 + 33 * Math.sin(a) + '%'; b.style.background = i.dataset.c;
-        im.src = i.dataset.img; im.alt = ''; s.textContent = n; b.append(im, s);
-        b.onclick = function () { mine.splice(k, 1); draw(); };
-        th.appendChild(b);
-      });
-      msg.textContent = mine.length ? mine.length + ' masale aapki thali me hain.' : 'Thali khali hai, masala chuniye.';
+      for (var k = 0; k < 6; k++) {
+        var c = document.createElement('button'), n = mine[k];
+        c.type = 'button'; c.className = 'slot';
+        if (n) {
+          var im = new Image(); im.src = items.find(function (x) { return x.dataset.n === n; }).dataset.img; im.alt = n;
+          c.title = n + ' hatayein'; c.appendChild(im);
+          c.onclick = (function (j) { return function () { mine.splice(j, 1); draw(); }; })(k);
+        } else { c.textContent = '+'; c.disabled = true; c.setAttribute('aria-label', 'Khali khaana'); }
+        th.appendChild(c);
+      }
+      msg.textContent = mine.length ? mine.length + ' / 6 masale aapke box me hain.' : 'Box khali hai, upar se masala chuniye.';
     }
     items.forEach(function (i) {
       i.onclick = function () { var k = mine.indexOf(i.dataset.n); if (k > -1) mine.splice(k, 1); else mine.push(i.dataset.n); draw(); };
@@ -217,8 +252,8 @@ $mins  = array( 3, 5, 5, 2, 10, 2 );
       b.onclick = function () {
         if (b.dataset.a === 'clear') { mine = []; draw(); return; }
         if (!mine.length) { msg.textContent = 'Pehle masale chuniye.'; return; }
-        if (b.dataset.a === 'share') { window.open('https://wa.me/?text=' + encodeURIComponent('Meri Pushp Thali: ' + mine.join(', '))); return; }
-        try { localStorage.setItem(key, JSON.stringify(mine)); msg.textContent = 'Thali is device par save ho gayi.'; } catch (e) { msg.textContent = 'Save nahi ho payi.'; }
+        if (b.dataset.a === 'share') { window.open('https://wa.me/?text=' + encodeURIComponent('Mera Pushp Spice Box: ' + mine.join(', '))); return; }
+        try { localStorage.setItem(key, JSON.stringify(mine)); msg.textContent = 'Aapka box is device par save ho gaya.'; } catch (e) { msg.textContent = 'Save nahi ho paya.'; }
       };
     });
     try { mine = (JSON.parse(localStorage.getItem(key)) || []).filter(function (n) { return items.some(function (i) { return i.dataset.n === n; }); }); } catch (e) { mine = []; }

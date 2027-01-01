@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pushp Preview</title><link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Poppins&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<title>Pushp Preview</title><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Poppins&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
 <body >
 <header class="head">
   <div class="wrap">
@@ -23,19 +23,24 @@
 </section>
 <main class="recipe">
   <section class="box info" id="card">
-    <div>
-      <img src="./assets/gobi.jpg" alt="">      <div class="acts"><button type="button" class="main" onclick="window.print()">Print Recipe</button></div>
+    <div id="video">
+              <video class="cardvid" controls muted loop autoplay playsinline src="./assets/video.mp4"></video>
+            <div class="acts"><button type="button" class="main" onclick="window.print()">Print Recipe</button></div>
     </div>
     <div>
       <h2>Gobi Paneer</h2>
       <p>Soft paneer and fresh gobi cooked in a spicy onion tomato gravy with Pushp masale. Serve hot with roti or naan.</p>
-      <p>Author <b>Pushp Kitchen</b><br>Course <b>Dinner</b><br>Cuisine <b>Indian</b><br>Difficulty <b>Easy</b><br>Servings <b>4</b></p>
+      <p>Author <b>Pushp Kitchen</b><br>Course <b>Dinner</b><br>Cuisine <b>Indian</b><br>Difficulty <b>Easy</b></p>
     </div>
-    <div class="times"><div>Prep<b>10 mins</b></div><div>Cook<b>15 mins</b></div><div>Rest<b>5 mins</b></div><div>Total<b>30 Mins</b></div></div>
+    <div class="times">
+              <div><i>&#128298;</i><span>Prep</span><b>10 mins</b></div>
+              <div><i>&#127859;</i><span>Cook</span><b>15 mins</b></div>
+              <div><i>&#9749;</i><span>Rest</span><b>5 mins</b></div>
+              <div><i>&#9201;</i><span>Total</span><b>30 Mins</b></div>
+          </div>
   </section>
 
   <section class="box">
-    <div class="scale">Servings: <button type="button" class="on" data-x="1">1x</button><button type="button" data-x="2">2x</button><button type="button" data-x="3">3x</button></div>
     <h2>Ingredients</h2>
           <h3>Vegetables</h3>
       <div class="ings">
@@ -96,19 +101,23 @@
   </section>
 
   <section class="thali-box reveal" data-dish="gobi-paneer">
-    <header><h2>Apni Pushp Thali Banayein</h2><p>Side se Pushp masale chuniye, wo seedhe aapki thali me sajenge.</p></header>
+    <h2>Create Your Own <em>Spice Box!</em></h2>
+    <p class="sub-h">Masala chuniye, wo seedha aapke box me bhar jayega.</p>
     <div class="shelf">
-              <button type="button" data-n="Chilli Powder" data-img="./assets/p1.jpg" data-c="#c4141a"><img src="./assets/p1.jpg" alt=""><span>Chilli Powder</span></button>
-              <button type="button" data-n="Paneer Masala" data-img="./assets/p2.jpg" data-c="#d9822b"><img src="./assets/p2.jpg" alt=""><span>Paneer Masala</span></button>
-              <button type="button" data-n="Rajma Masala" data-img="./assets/p3.jpg" data-c="#9c3d1f"><img src="./assets/p3.jpg" alt=""><span>Rajma Masala</span></button>
-              <button type="button" data-n="Garam Masala" data-img="./assets/p4.jpg" data-c="#4a2a1a"><img src="./assets/p4.jpg" alt=""><span>Garam Masala</span></button>
-              <button type="button" data-n="Achar Masala" data-img="./assets/product.png" data-c="#d2451e"><img src="./assets/product.png" alt=""><span>Achar Masala</span></button>
-              <button type="button" data-n="Cumin Powder" data-img="./assets/cumin.jpg" data-c="#8a6a34"><img src="./assets/cumin.jpg" alt=""><span>Cumin Powder</span></button>
+              <button type="button" data-n="Black Pepper Powder" data-img="./assets/sp1.png"><img src="./assets/sp1.png" alt=""><span>Black Pepper Powder</span></button>
+              <button type="button" data-n="Shahi Hing" data-img="./assets/sp2.png"><img src="./assets/sp2.png" alt=""><span>Shahi Hing</span></button>
+              <button type="button" data-n="Jain Kitchen King" data-img="./assets/sp3.png"><img src="./assets/sp3.png" alt=""><span>Jain Kitchen King</span></button>
+              <button type="button" data-n="Chilli Flakes" data-img="./assets/sp4.png"><img src="./assets/sp4.png" alt=""><span>Chilli Flakes</span></button>
+              <button type="button" data-n="Jal-Jeera Masala" data-img="./assets/sp5.png"><img src="./assets/sp5.png" alt=""><span>Jal-Jeera Masala</span></button>
+              <button type="button" data-n="Turmeric Powder" data-img="./assets/sp6.png"><img src="./assets/sp6.png" alt=""><span>Turmeric Powder</span></button>
           </div>
-    <div>
-      <div class="thali" aria-live="polite"><div class="centre">Pushp<br>Thali</div></div>
-      <p class="msg" role="status"></p>
-      <p class="dacts"><button type="button" data-a="save">Thali save karein</button><button type="button" data-a="share">WhatsApp par bhejein</button><button type="button" data-a="clear">Khali karein</button></p>
+    <div class="boxside">
+      <div class="stagebox">
+        <img data-nozoom src="./assets/spicebox.jpg" alt="Lakdi ka 6 khaano wala spice box">
+        <div class="wood"></div>
+      </div>
+    <p class="msg" role="status"></p>
+    <p class="dacts"><button type="button" data-a="save">Box save karein</button><button type="button" data-a="share">WhatsApp par bhejein</button><button type="button" data-a="clear">Khali karein</button></p>
     </div>
   </section>
 
@@ -126,11 +135,6 @@
       <button type="submit" class="btn">Tip bhejein</button>
     </form>
   </section>
-
-  <section class="box vid" id="video">
-    <h2>Recipe Video</h2>
-          <video controls playsinline preload="metadata" src="./assets/video.mp4"></video>
-      </section>
 
   <section class="box reveal">
     <h2>Products Used</h2>
@@ -181,27 +185,63 @@
           <a href="recipe.html?dish=paneer-butter-masala"><small>Next &rarr;</small>Paneer Butter Masala</a>
       </nav>
 
-  <section class="like reveal">
-    <h2>You may also like...</h2>
-    <div class="grid">
+  <section class="row like reveal">
+    <div class="rowhead"><h2>You may also like...</h2>
+      <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
+      <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="track">
               <article class="card">
-          <div class="thumb"></div>
-          <h3>Masala Poha</h3>
+          <div class="thumb"></div>          <h3>Paneer Butter Masala</h3>
+          <p>30 Mins | Easy</p>
+          <a class="go" href="recipe.html?dish=paneer-butter-masala" aria-label="Paneer Butter Masala"></a>
+        </article>
+              <article class="card">
+          <div class="thumb"></div>          <h3>Masala Poha</h3>
           <p>15 Mins | Easy</p>
           <a class="go" href="recipe.html?dish=masala-poha" aria-label="Masala Poha"></a>
         </article>
               <article class="card">
-          <div class="thumb"></div>
-          <h3>Chole Bhature</h3>
+          <div class="thumb"></div>          <h3>Chole Bhature</h3>
           <p>45 Mins | Medium</p>
           <a class="go" href="recipe.html?dish=chole-bhature" aria-label="Chole Bhature"></a>
         </article>
               <article class="card">
-          <div class="thumb"></div>
-          <h3>Samosa</h3>
+          <div class="thumb"></div>          <h3>Samosa</h3>
           <p>40 Mins | Medium</p>
           <a class="go" href="recipe.html?dish=samosa" aria-label="Samosa"></a>
         </article>
+              <article class="card">
+          <div class="thumb"></div>          <h3>Veg Biryani</h3>
+          <p>50 Mins | Medium</p>
+          <a class="go" href="recipe.html?dish=veg-biryani" aria-label="Veg Biryani"></a>
+        </article>
+              <article class="card">
+          <div class="thumb"></div>          <h3>Aloo Paratha</h3>
+          <p>25 Mins | Easy</p>
+          <a class="go" href="recipe.html?dish=aloo-paratha" aria-label="Aloo Paratha"></a>
+        </article>
+              <article class="card">
+          <div class="thumb"></div>          <h3>Shahi Paneer</h3>
+          <p>40 Mins | Medium</p>
+          <a class="go" href="recipe.html?dish=shahi-paneer" aria-label="Shahi Paneer"></a>
+        </article>
+          </div>
+  </section>
+
+  
+<section class="row reels reveal">
+    <div class="rowhead"><h2>Dinner Reels</h2>
+      <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
+      <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+    </div>
+        <div class="reeltrack track">
+                    <div class="reel empty"><b>&#9654;</b><span>Dinner reel jaldi aa rahi hai</span></div>
+              <div class="reel empty"><b>&#9654;</b><span>Dinner reel jaldi aa rahi hai</span></div>
+              <div class="reel empty"><b>&#9654;</b><span>Dinner reel jaldi aa rahi hai</span></div>
+              <div class="reel empty"><b>&#9654;</b><span>Dinner reel jaldi aa rahi hai</span></div>
+              <div class="reel empty"><b>&#9654;</b><span>Dinner reel jaldi aa rahi hai</span></div>
+              <div class="reel empty"><b>&#9654;</b><span>Dinner reel jaldi aa rahi hai</span></div>
           </div>
   </section>
 </main>
@@ -221,21 +261,22 @@
   });
   one('.ing').forEach(function (b) { b.onclick = function () { b.classList.toggle('done'); }; });
   (function () {
-    var box = document.querySelector('.thali-box'), th = box.querySelector('.thali'), msg = box.querySelector('.msg');
-    var items = Array.from(box.querySelectorAll('.shelf button')), key = 'thali-' + box.dataset.dish, mine = [];
+    var box = document.querySelector('.thali-box'), th = box.querySelector('.wood'), msg = box.querySelector('.msg');
+    var items = Array.from(box.querySelectorAll('.shelf button')), key = 'spicebox-' + box.dataset.dish, mine = [];
     function draw() {
-      th.querySelectorAll('.bowl').forEach(function (b) { b.remove(); });
+      th.innerHTML = '';
       items.forEach(function (i) { i.classList.toggle('on', mine.indexOf(i.dataset.n) > -1); });
-      mine.forEach(function (n, k) {
-        var i = items.find(function (x) { return x.dataset.n === n; });
-        var a = (k / mine.length) * 2 * Math.PI - Math.PI / 2, b = document.createElement('button'), im = new Image(), s = document.createElement('span');
-        b.type = 'button'; b.className = 'bowl'; b.title = n + ' hatayein';
-        b.style.left = 50 + 33 * Math.cos(a) + '%'; b.style.top = 50 + 33 * Math.sin(a) + '%'; b.style.background = i.dataset.c;
-        im.src = i.dataset.img; im.alt = ''; s.textContent = n; b.append(im, s);
-        b.onclick = function () { mine.splice(k, 1); draw(); };
-        th.appendChild(b);
-      });
-      msg.textContent = mine.length ? mine.length + ' masale aapki thali me hain.' : 'Thali khali hai, masala chuniye.';
+      for (var k = 0; k < 6; k++) {
+        var c = document.createElement('button'), n = mine[k];
+        c.type = 'button'; c.className = 'slot';
+        if (n) {
+          var im = new Image(); im.src = items.find(function (x) { return x.dataset.n === n; }).dataset.img; im.alt = n;
+          c.title = n + ' hatayein'; c.appendChild(im);
+          c.onclick = (function (j) { return function () { mine.splice(j, 1); draw(); }; })(k);
+        } else { c.textContent = '+'; c.disabled = true; c.setAttribute('aria-label', 'Khali khaana'); }
+        th.appendChild(c);
+      }
+      msg.textContent = mine.length ? mine.length + ' / 6 masale aapke box me hain.' : 'Box khali hai, upar se masala chuniye.';
     }
     items.forEach(function (i) {
       i.onclick = function () { var k = mine.indexOf(i.dataset.n); if (k > -1) mine.splice(k, 1); else mine.push(i.dataset.n); draw(); };
@@ -244,8 +285,8 @@
       b.onclick = function () {
         if (b.dataset.a === 'clear') { mine = []; draw(); return; }
         if (!mine.length) { msg.textContent = 'Pehle masale chuniye.'; return; }
-        if (b.dataset.a === 'share') { window.open('https://wa.me/?text=' + encodeURIComponent('Meri Pushp Thali: ' + mine.join(', '))); return; }
-        try { localStorage.setItem(key, JSON.stringify(mine)); msg.textContent = 'Thali is device par save ho gayi.'; } catch (e) { msg.textContent = 'Save nahi ho payi.'; }
+        if (b.dataset.a === 'share') { window.open('https://wa.me/?text=' + encodeURIComponent('Mera Pushp Spice Box: ' + mine.join(', '))); return; }
+        try { localStorage.setItem(key, JSON.stringify(mine)); msg.textContent = 'Aapka box is device par save ho gaya.'; } catch (e) { msg.textContent = 'Save nahi ho paya.'; }
       };
     });
     try { mine = (JSON.parse(localStorage.getItem(key)) || []).filter(function (n) { return items.some(function (i) { return i.dataset.n === n; }); }); } catch (e) { mine = []; }
@@ -309,7 +350,7 @@ if (snd) snd.onclick = function () {
 document.querySelectorAll('.row').forEach(function (row) {
   var t = row.querySelector('.track');
   row.querySelectorAll('[data-dir]').forEach(function (b) {
-    b.onclick = function () { t.scrollBy({ left: b.dataset.dir * t.clientWidth * 0.9, behavior: 'smooth' }); };
+    b.onclick = function () { t.scrollBy({ left: b.dataset.dir * (t.firstElementChild.offsetWidth || t.clientWidth) + b.dataset.dir * 12, behavior: 'smooth' }); };
   });
 });
 document.querySelectorAll('.cats button').forEach(function (btn) {
